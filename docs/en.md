@@ -4,8 +4,7 @@
 project.** It brings your Hoymiles micro-inverters into Gladys through
 [OpenDTU](https://www.opendtu.solar/), the open-source gateway (an ESP32 with
 an NRF24 or CMT2300A radio module) that talks to the inverters. Everything
-stays on your local network: no cloud, no account. Hoymiles is a trademark
-of Hoymiles Power Electronics Inc.
+stays on your local network: no cloud, no account.
 
 ## What you need
 
@@ -103,3 +102,5 @@ instance `{{0.0.power}}` when this action is the first of the scene).
 
 The integration talks to your OpenDTU only, on your local network. The
 password is sent to OpenDTU and nowhere else; it is never logged.
+
+Hoymiles and its logo are trademarks of Hoymiles Power Electronics Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hoymiles Power Electronics Inc.

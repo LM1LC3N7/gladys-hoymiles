@@ -4,8 +4,7 @@
 OpenDTU.** Il amène vos micro-onduleurs Hoymiles dans Gladys via
 [OpenDTU](https://www.opendtu.solar/), la passerelle open source (un ESP32
 avec un module radio NRF24 ou CMT2300A) qui dialogue avec les onduleurs. Tout
-reste sur votre réseau local : sans cloud, sans compte. Hoymiles est une
-marque de Hoymiles Power Electronics Inc.
+reste sur votre réseau local : sans cloud, sans compte.
 
 ## Ce qu'il vous faut
 
@@ -114,3 +113,5 @@ est la première de la scène).
 L'intégration ne parle qu'à votre OpenDTU, sur votre réseau local. Le mot de
 passe est envoyé à OpenDTU et nulle part ailleurs ; il n'est jamais écrit
 dans les logs.
+
+Hoymiles et son logo sont des marques de Hoymiles Power Electronics Inc. Cette intégration est non officielle, sans lien avec Hoymiles Power Electronics Inc. ni approuvée par Hoymiles Power Electronics Inc.

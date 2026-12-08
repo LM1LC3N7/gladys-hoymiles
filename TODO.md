@@ -58,3 +58,7 @@
 - A "DTU" device (OpenDTU uptime, Wi-Fi signal, radio state).
 - Restart an inverter (`POST /api/power/config` with `restart`) as a button.
 - A production forecast scene condition, with a weather integration.
+
+## Decisions
+
+- 2026-12-08 — Logo: permitted; header logo of https://www.hoymiles.com/ (https://w3oss.hoymiles.com/uploadfile/1/202511/90d38bae74.svg, coloured version, copied as is to assets/logo.svg); no terms, brand or press page found (privacy policy only); holder read in the footer: © 2025 Hoymiles Power Electronics Inc.

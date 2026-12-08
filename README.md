@@ -55,3 +55,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 ## License
 
 Apache-2.0.
+
+Hoymiles and its logo are trademarks of Hoymiles Power Electronics Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hoymiles Power Electronics Inc.
