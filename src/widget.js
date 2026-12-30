@@ -10,6 +10,7 @@
 import { WIDGET_COLORS } from '@gladysassistant/integration-sdk';
 import { FEATURE, ids } from './devices.js';
 import { T, fmt } from './i18n.js';
+import { dateFormatter } from './dateFormatter.js';
 
 const pick = (text, language) => (typeof text === 'string' ? text : (text[language] ?? text.en));
 
@@ -37,7 +38,7 @@ function limitText(reading, language) {
 function caption(readAt, language) {
   let time = '';
   try {
-    time = new Intl.DateTimeFormat(language === 'fr' ? 'fr-FR' : 'en-GB', {
+    time = dateFormatter(language === 'fr' ? 'fr-FR' : 'en-GB', {
       hour: '2-digit',
       minute: '2-digit',
     }).format(new Date(readAt));
