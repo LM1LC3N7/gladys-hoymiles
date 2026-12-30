@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-30
+
 ### Fixed
 
 - Memory growth: the date formatters are now created once and reused. A new one at every call kept native memory that
@@ -55,7 +57,8 @@ the notes of the version's GitHub Release.
 - Both OpenDTU firmware generations: the live data with the channels inline
   (2023) or per inverter (`?inv=<serial>`, recent ones).
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-hoymiles/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-hoymiles/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-hoymiles/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-hoymiles/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-hoymiles/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-hoymiles/releases/tag/v0.1.1
